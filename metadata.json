@@ -1,0 +1,6 @@
+{
+  "name": "MYRA AI",
+  "description": "Futuristic Sci-Fi AI Companion & Voice Assistant with dynamic animated Aura orb and AI model connectors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
